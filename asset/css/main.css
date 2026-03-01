@@ -20,7 +20,7 @@ ul{
 
 body{
     font-family: 'arvo', serif;
-    background-color: var(--tercery-color);
+    background-color: var(--white-font);
     color: var(--gray-dark);
     font-weight: 400;
     font-style: normal;
@@ -64,7 +64,7 @@ a:hover{
 }
 
 .logo{
-    width: 150px;
+    width: 95px;
 }
 
 .quienes-somos{
@@ -91,4 +91,38 @@ a:hover{
     font-size: 36px;
     font-weight: 800;
     
+}
+
+.servicios-container{
+    background-color: var(--primary-color);
+    padding: 80px 30px;
+    color: var(--white-font);
+}
+
+.servicios{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 20px;
+}
+
+.center{
+    text-align: center;
+}
+
+.footer-container{
+    background-color: var(--gray-dark);
+    padding: 50px 0px 0px 0px;
+    gap: 20px;
+    padding: 0px 40px;
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 0px 40px;
+}
+
+.logo-footer{
+    max-width: 100px;
 }
