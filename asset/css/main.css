@@ -28,3 +28,67 @@ body{
     margin: 0;
     padding: 0;
 }
+
+a{
+    text-decoration: none;
+    color: var(--white-font);
+}
+
+a:hover{
+    color: var(--gray-dark);
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+    background-color: var(--primary-color); 
+}
+
+.navbar-list{
+    display: flex;
+    gap: 20;
+
+}
+
+.navbar-list a{
+    display: block;
+    font-size: 16px;
+    color: var(--white-font);
+    padding: 0.5rem 0.5rem;
+}
+
+.navbar-list a:hover{
+    color: var(--gray-dark);
+}
+
+.logo{
+    width: 150px;
+}
+
+.quienes-somos{
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    color: var(--gray-dark);
+    padding: 80px;
+    gap: 50px;
+
+}
+
+.padding-80{
+    padding: 5px 40px 10px 5px;
+}
+
+.img-repro{
+    width: 750px;
+    border: 1px solid white;
+    border-radius: 25px;
+}
+
+.quienes-somos h1{
+    color: var(--primary-color);
+    font-size: 36px;
+    font-weight: 800;
+    
+}
