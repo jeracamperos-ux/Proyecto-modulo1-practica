@@ -21,7 +21,7 @@ ul{
 body{
     font-family: 'arvo', serif;
     background-color: var(--white-font);
-    color: var(--gray-dark);
+    color: var(--white-font);
     font-weight: 400;
     font-style: normal;
     line-height: 1.5rem;
@@ -48,15 +48,16 @@ a:hover{
 
 .navbar-list{
     display: flex;
-    gap: 20;
+    gap: 20px;
 
 }
 
 .navbar-list a{
     display: block;
-    font-size: 16px;
+    font-size: 20px;
     color: var(--white-font);
-    padding: 0.5rem 0.5rem;
+    padding: 1rem 1rem;
+    margin: 10px 0px;
 }
 
 .navbar-list a:hover{
@@ -64,7 +65,8 @@ a:hover{
 }
 
 .logo{
-    width: 95px;
+    width: 115px;
+    padding: 1rem 1rem;
 }
 
 .quienes-somos{
@@ -82,7 +84,7 @@ a:hover{
 
 .img-repro{
     width: 750px;
-    border: 1px solid white;
+    /*border: 1px solid white;*/
     border-radius: 25px;
 }
 
@@ -94,9 +96,9 @@ a:hover{
 }
 
 .servicios-container{
-    background-color: var(--primary-color);
+    background-color: var(--white-font);
     padding: 80px 30px;
-    color: var(--white-font);
+    color: var(--gray-dark);
 }
 
 .servicios{
@@ -110,7 +112,7 @@ a:hover{
 }
 
 .footer-container{
-    background-color: var(--gray-dark);
+    background-color: var(--primary-color);
     padding: 50px 0px 0px 0px;
     gap: 20px;
     padding: 0px 40px;
@@ -125,4 +127,14 @@ a:hover{
 
 .logo-footer{
     max-width: 100px;
+    padding: 1rem 1rem;
 }
+
+.titulo{
+    color: var(--primary-color);
+}
+
+.col i{
+    color: var(--primary-color);
+}
+
